@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-11-30T05:37:12.147Z",
+  "lastUpdated": "2026-11-30T17:59:29.139Z",
   "freeGames": [
     {
       "id": 3865,
@@ -14,7 +14,7 @@
       "type": "Game",
       "platforms": "PC, Itch.io, DRM-Free",
       "end_date": "2026-12-02 23:59:00",
-      "users": 4610,
+      "users": 7490,
       "status": "Active",
       "gamerpower_url": "https://www.gamerpower.com/outbreak-breaker-itch-io-giveaway",
       "open_giveaway": "https://www.gamerpower.com/open/outbreak-breaker-itch-io-giveaway"
@@ -32,7 +32,7 @@
       "type": "Game",
       "platforms": "PC, Itch.io, DRM-Free",
       "end_date": "2026-12-06 23:59:00",
-      "users": 14480,
+      "users": 16730,
       "status": "Active",
       "gamerpower_url": "https://www.gamerpower.com/lonely-in-the-winter-itch-io-giveaway",
       "open_giveaway": "https://www.gamerpower.com/open/lonely-in-the-winter-itch-io-giveaway"
@@ -50,7 +50,7 @@
       "type": "Game",
       "platforms": "PC, Itch.io",
       "end_date": "2026-12-04 23:59:00",
-      "users": 15060,
+      "users": 17260,
       "status": "Active",
       "gamerpower_url": "https://www.gamerpower.com/n-a",
       "open_giveaway": "https://www.gamerpower.com/open/n-a"
@@ -68,7 +68,7 @@
       "type": "Game",
       "platforms": "PC, Itch.io",
       "end_date": "2026-12-31 23:59:00",
-      "users": 15420,
+      "users": 17650,
       "status": "Active",
       "gamerpower_url": "https://www.gamerpower.com/rulebound-itch-io-giveaway",
       "open_giveaway": "https://www.gamerpower.com/open/rulebound-itch-io-giveaway"
@@ -86,28 +86,10 @@
       "type": "Game",
       "platforms": "PC, DRM-Free",
       "end_date": "N/A",
-      "users": 29180,
+      "users": 30820,
       "status": "Active",
       "gamerpower_url": "https://www.gamerpower.com/mysterious-house-pc-giveaway",
       "open_giveaway": "https://www.gamerpower.com/open/mysterious-house-pc-giveaway"
-    },
-    {
-      "id": 3860,
-      "title": "Dead Age 2 (GOG) Giveaway",
-      "worth": "$17.99",
-      "thumbnail": "https://www.gamerpower.com/offers/1/6b0969de22e37.jpg",
-      "image": "https://www.gamerpower.com/offers/1b/6b0969de22e37.jpg",
-      "description": "Download Dead Age 2 for free via GOG! Dead Age 2 is a fun indie survival RPG with rogue-like features, fast-paced turn-based combat and survival all in one.",
-      "instructions": "1. Click the \"Go to giveaway\" green button and you will be redirected to the GOG home page\r\n2. Scroll down until you find the game banner.\r\n3. Click the \"Get it Free\" button and login into your GOG account to unlock the game.",
-      "open_giveaway_url": "https://www.gamerpower.com/open/dead-age-2-gog-giveaway",
-      "published_date": "2026-11-27 06:30:38",
-      "type": "Game",
-      "platforms": "PC, GOG, DRM-Free",
-      "end_date": "2026-11-30 14:40:09",
-      "users": 26360,
-      "status": "Active",
-      "gamerpower_url": "https://www.gamerpower.com/dead-age-2-gog-giveaway",
-      "open_giveaway": "https://www.gamerpower.com/open/dead-age-2-gog-giveaway"
     },
     {
       "id": 3858,
@@ -122,7 +104,7 @@
       "type": "Game",
       "platforms": "Android, iOS",
       "end_date": "2026-12-03 23:59:00",
-      "users": 6940,
+      "users": 7470,
       "status": "Active",
       "gamerpower_url": "https://www.gamerpower.com/a-tiny-sticker-tale-mobile-giveaway",
       "open_giveaway": "https://www.gamerpower.com/open/a-tiny-sticker-tale-mobile-giveaway"
@@ -140,7 +122,7 @@
       "type": "Game",
       "platforms": "PC, Epic Games Store",
       "end_date": "2026-12-03 23:59:00",
-      "users": 16990,
+      "users": 18550,
       "status": "Active",
       "gamerpower_url": "https://www.gamerpower.com/bread-and-fred-epic-games-giveaway",
       "open_giveaway": "https://www.gamerpower.com/open/bread-and-fred-epic-games-giveaway"
@@ -158,7 +140,7 @@
       "type": "Game",
       "platforms": "PC, Epic Games Store",
       "end_date": "2026-12-02 23:59:00",
-      "users": 51570,
+      "users": 53070,
       "status": "Active",
       "gamerpower_url": "https://www.gamerpower.com/contractor-the-clean-up-part-2-epic-games-giveaway",
       "open_giveaway": "https://www.gamerpower.com/open/contractor-the-clean-up-part-2-epic-games-giveaway"
@@ -176,7 +158,7 @@
       "type": "Game",
       "platforms": "PC, DRM-Free",
       "end_date": "N/A",
-      "users": 171370,
+      "users": 173340,
       "status": "Active",
       "gamerpower_url": "https://www.gamerpower.com/my-darkest-witch-pc-giveaway",
       "open_giveaway": "https://www.gamerpower.com/open/my-darkest-witch-pc-giveaway"
@@ -194,7 +176,7 @@
       "type": "Game",
       "platforms": "PC, DRM-Free",
       "end_date": "N/A",
-      "users": 192350,
+      "users": 194170,
       "status": "Active",
       "gamerpower_url": "https://www.gamerpower.com/ancient-evil-pc-giveaway",
       "open_giveaway": "https://www.gamerpower.com/open/ancient-evil-pc-giveaway"
@@ -212,7 +194,7 @@
       "type": "Game",
       "platforms": "PC, DRM-Free",
       "end_date": "N/A",
-      "users": 226580,
+      "users": 228640,
       "status": "Active",
       "gamerpower_url": "https://www.gamerpower.com/last-room-pc-giveaway",
       "open_giveaway": "https://www.gamerpower.com/open/last-room-pc-giveaway"
@@ -230,7 +212,7 @@
       "type": "Game",
       "platforms": "PC, DRM-Free",
       "end_date": "N/A",
-      "users": 295870,
+      "users": 297640,
       "status": "Active",
       "gamerpower_url": "https://www.gamerpower.com/best-plumber-pc-giveaway",
       "open_giveaway": "https://www.gamerpower.com/open/best-plumber-pc-giveaway"
@@ -248,7 +230,7 @@
       "type": "Game",
       "platforms": "PC, DRM-Free",
       "end_date": "N/A",
-      "users": 354160,
+      "users": 355750,
       "status": "Active",
       "gamerpower_url": "https://www.gamerpower.com/battle-ram-pc-giveaway",
       "open_giveaway": "https://www.gamerpower.com/open/battle-ram-pc-giveaway"
@@ -266,28 +248,10 @@
       "type": "Game",
       "platforms": "PC, DRM-Free",
       "end_date": "N/A",
-      "users": 367410,
+      "users": 368960,
       "status": "Active",
       "gamerpower_url": "https://www.gamerpower.com/leaper-pc-giveaway",
       "open_giveaway": "https://www.gamerpower.com/open/leaper-pc-giveaway"
-    },
-    {
-      "id": 2478,
-      "title": "Boots Quest DX (itch.io) Giveaway",
-      "worth": "$9.99",
-      "thumbnail": "https://www.gamerpower.com/offers/1/64cd77c7ac5fe.jpg",
-      "image": "https://www.gamerpower.com/offers/1b/64cd77c7ac5fe.jpg",
-      "description": "Download Boots Quest DX for free on itch.io! Boots Quest DX is a small adventure game with lots of puzzles and items to collect!",
-      "instructions": "1. Click the button to visit the giveaway page.\r\n2. Download directly via itch.io before the offer expires.\r\n3. It´s that easy! Enjoy the game!",
-      "open_giveaway_url": "https://www.gamerpower.com/open/boots-quest-dx-itch-io-giveaway",
-      "published_date": "2026-07-31 12:10:25",
-      "type": "Game",
-      "platforms": "PC, Itch.io",
-      "end_date": "2026-11-30 23:59:59",
-      "users": 36230,
-      "status": "Active",
-      "gamerpower_url": "https://www.gamerpower.com/boots-quest-dx-itch-io-giveaway",
-      "open_giveaway": "https://www.gamerpower.com/open/boots-quest-dx-itch-io-giveaway"
     },
     {
       "id": 3716,
@@ -302,7 +266,7 @@
       "type": "Game",
       "platforms": "PC, Steam",
       "end_date": "N/A",
-      "users": 888890,
+      "users": 891880,
       "status": "Active",
       "gamerpower_url": "https://www.gamerpower.com/dwarven-realms-steam-key-giveaway",
       "open_giveaway": "https://www.gamerpower.com/open/dwarven-realms-steam-key-giveaway"
@@ -320,7 +284,7 @@
       "type": "Game",
       "platforms": "PC",
       "end_date": "2026-12-02 23:59:01",
-      "users": 19960,
+      "users": 21690,
       "status": "Active",
       "gamerpower_url": "https://www.gamerpower.com/tim-tim-2-the-almighty-gnome-itch-io-giveaway",
       "open_giveaway": "https://www.gamerpower.com/open/tim-tim-2-the-almighty-gnome-itch-io-giveaway"
@@ -338,7 +302,7 @@
       "type": "Game",
       "platforms": "PC",
       "end_date": "N/A",
-      "users": 421190,
+      "users": 422970,
       "status": "Active",
       "gamerpower_url": "https://www.gamerpower.com/gigabash-pc-giveaway",
       "open_giveaway": "https://www.gamerpower.com/open/gigabash-pc-giveaway"
@@ -356,7 +320,7 @@
       "type": "Game",
       "platforms": "VR",
       "end_date": "N/A",
-      "users": 412820,
+      "users": 414230,
       "status": "Active",
       "gamerpower_url": "https://www.gamerpower.com/sharknado-vr-rift-giveaway",
       "open_giveaway": "https://www.gamerpower.com/open/sharknado-vr-rift-giveaway"
@@ -374,7 +338,7 @@
       "type": "Game",
       "platforms": "PC, Itch.io, DRM-Free",
       "end_date": "N/A",
-      "users": 626910,
+      "users": 628970,
       "status": "Active",
       "gamerpower_url": "https://www.gamerpower.com/dual-chroma-academy-carols-itch-io-giveaway",
       "open_giveaway": "https://www.gamerpower.com/open/dual-chroma-academy-carols-itch-io-giveaway"
