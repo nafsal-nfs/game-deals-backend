@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-05T23:41:38.636Z",
+  "lastUpdated": "2026-12-06T05:14:32.799Z",
   "freeGames": [
     {
       "id": 1294,
@@ -14,7 +14,7 @@
       "type": "Game",
       "platforms": "PC, DRM-Free",
       "end_date": "N/A",
-      "users": 56750,
+      "users": 58280,
       "status": "Active",
       "gamerpower_url": "https://www.gamerpower.com/die-young",
       "open_giveaway": "https://www.gamerpower.com/open/die-young"
@@ -32,7 +32,7 @@
       "type": "Game",
       "platforms": "Android, iOS",
       "end_date": "2026-12-10 23:59:00",
-      "users": 5530,
+      "users": 5870,
       "status": "Active",
       "gamerpower_url": "https://www.gamerpower.com/hidden-around-the-world-mobile-giveaway",
       "open_giveaway": "https://www.gamerpower.com/open/hidden-around-the-world-mobile-giveaway"
@@ -50,7 +50,7 @@
       "type": "Game",
       "platforms": "PC, Epic Games Store",
       "end_date": "2026-12-10 23:59:00",
-      "users": 12930,
+      "users": 13450,
       "status": "Active",
       "gamerpower_url": "https://www.gamerpower.com/strange-antiquities-epic-games-giveaway",
       "open_giveaway": "https://www.gamerpower.com/open/strange-antiquities-epic-games-giveaway"
@@ -68,28 +68,10 @@
       "type": "Game",
       "platforms": "PC, Epic Games Store",
       "end_date": "2026-12-07 23:59:00",
-      "users": 73060,
+      "users": 73860,
       "status": "Active",
       "gamerpower_url": "https://www.gamerpower.com/mafia-hotel-epic-games-giveaway",
       "open_giveaway": "https://www.gamerpower.com/open/mafia-hotel-epic-games-giveaway"
-    },
-    {
-      "id": 3866,
-      "title": "Overclocked: A History of Violence (GOG) Giveaway",
-      "worth": "$14.99",
-      "thumbnail": "https://www.gamerpower.com/offers/1/6b1025ea2cb90.jpg",
-      "image": "https://www.gamerpower.com/offers/1b/6b1025ea2cb90.jpg",
-      "description": "Claim  Overclocked: A History of Violence for free via GOG! Overclocked: A History of Violence is a 3d point and click adventure game with a cinematic atmosphere.",
-      "instructions": "1. Click the button to visit the giveaway page\r\n2. Click the \"Go to giveaway\" green button and you will be redirected to the GOG home page.\r\n3. Scroll down until you find the game banner.\r\n4. Click the \"Get it Free\" button and login into your GOG account to unlock the game.",
-      "open_giveaway_url": "https://www.gamerpower.com/open/overclocked-a-history-of-violence-gog-giveaway",
-      "published_date": "2026-12-02 09:06:34",
-      "type": "Game",
-      "platforms": "PC, GOG, DRM-Free",
-      "end_date": "2026-12-05 23:59:00",
-      "users": 31560,
-      "status": "Active",
-      "gamerpower_url": "https://www.gamerpower.com/overclocked-a-history-of-violence-gog-giveaway",
-      "open_giveaway": "https://www.gamerpower.com/open/overclocked-a-history-of-violence-gog-giveaway"
     },
     {
       "id": 3863,
@@ -104,28 +86,10 @@
       "type": "Game",
       "platforms": "PC, Itch.io, DRM-Free",
       "end_date": "2026-12-06 23:59:00",
-      "users": 46480,
+      "users": 47980,
       "status": "Active",
       "gamerpower_url": "https://www.gamerpower.com/lonely-in-the-winter-itch-io-giveaway",
       "open_giveaway": "https://www.gamerpower.com/open/lonely-in-the-winter-itch-io-giveaway"
-    },
-    {
-      "id": 3862,
-      "title": "Ba Bị (itch.io) Giveaway",
-      "worth": "$4.99",
-      "thumbnail": "https://www.gamerpower.com/offers/1/6b0a1024d09c7.jpg",
-      "image": "https://www.gamerpower.com/offers/1b/6b0a1024d09c7.jpg",
-      "description": "Download Ba Bị for free on itch.io! Ba Bị 3D is a puzzle game based on Vietnamese folklore.",
-      "instructions": "1. Click the \"Get Giveaway\" button to visit the giveaway page.\r\n2. Click the button \"Download or Claim\" before the offer expires.\r\n3. Login into your itch.io account to access the game.",
-      "open_giveaway_url": "https://www.gamerpower.com/open/n-a",
-      "published_date": "2026-11-27 18:20:04",
-      "type": "Game",
-      "platforms": "PC, Itch.io",
-      "end_date": "2026-12-04 23:59:00",
-      "users": 47600,
-      "status": "Active",
-      "gamerpower_url": "https://www.gamerpower.com/n-a",
-      "open_giveaway": "https://www.gamerpower.com/open/n-a"
     },
     {
       "id": 3861,
@@ -140,7 +104,7 @@
       "type": "Game",
       "platforms": "PC, Itch.io",
       "end_date": "2026-12-31 23:59:00",
-      "users": 48340,
+      "users": 49870,
       "status": "Active",
       "gamerpower_url": "https://www.gamerpower.com/rulebound-itch-io-giveaway",
       "open_giveaway": "https://www.gamerpower.com/open/rulebound-itch-io-giveaway"
@@ -158,7 +122,7 @@
       "type": "Game",
       "platforms": "PC, DRM-Free",
       "end_date": "N/A",
-      "users": 56580,
+      "users": 57740,
       "status": "Active",
       "gamerpower_url": "https://www.gamerpower.com/mysterious-house-pc-giveaway",
       "open_giveaway": "https://www.gamerpower.com/open/mysterious-house-pc-giveaway"
@@ -176,7 +140,7 @@
       "type": "Game",
       "platforms": "PC, DRM-Free",
       "end_date": "N/A",
-      "users": 199840,
+      "users": 201010,
       "status": "Active",
       "gamerpower_url": "https://www.gamerpower.com/my-darkest-witch-pc-giveaway",
       "open_giveaway": "https://www.gamerpower.com/open/my-darkest-witch-pc-giveaway"
@@ -194,7 +158,7 @@
       "type": "Game",
       "platforms": "PC, DRM-Free",
       "end_date": "N/A",
-      "users": 219620,
+      "users": 220860,
       "status": "Active",
       "gamerpower_url": "https://www.gamerpower.com/ancient-evil-pc-giveaway",
       "open_giveaway": "https://www.gamerpower.com/open/ancient-evil-pc-giveaway"
@@ -212,7 +176,7 @@
       "type": "Game",
       "platforms": "PC, DRM-Free",
       "end_date": "N/A",
-      "users": 254690,
+      "users": 256030,
       "status": "Active",
       "gamerpower_url": "https://www.gamerpower.com/last-room-pc-giveaway",
       "open_giveaway": "https://www.gamerpower.com/open/last-room-pc-giveaway"
@@ -230,7 +194,7 @@
       "type": "Game",
       "platforms": "PC, DRM-Free",
       "end_date": "N/A",
-      "users": 324190,
+      "users": 325630,
       "status": "Active",
       "gamerpower_url": "https://www.gamerpower.com/best-plumber-pc-giveaway",
       "open_giveaway": "https://www.gamerpower.com/open/best-plumber-pc-giveaway"
@@ -248,7 +212,7 @@
       "type": "Game",
       "platforms": "PC, DRM-Free",
       "end_date": "N/A",
-      "users": 381960,
+      "users": 383430,
       "status": "Active",
       "gamerpower_url": "https://www.gamerpower.com/battle-ram-pc-giveaway",
       "open_giveaway": "https://www.gamerpower.com/open/battle-ram-pc-giveaway"
@@ -266,7 +230,7 @@
       "type": "Game",
       "platforms": "PC, DRM-Free",
       "end_date": "N/A",
-      "users": 395130,
+      "users": 396550,
       "status": "Active",
       "gamerpower_url": "https://www.gamerpower.com/leaper-pc-giveaway",
       "open_giveaway": "https://www.gamerpower.com/open/leaper-pc-giveaway"
@@ -284,7 +248,7 @@
       "type": "Game",
       "platforms": "PC, Steam",
       "end_date": "N/A",
-      "users": 932150,
+      "users": 934010,
       "status": "Active",
       "gamerpower_url": "https://www.gamerpower.com/dwarven-realms-steam-key-giveaway",
       "open_giveaway": "https://www.gamerpower.com/open/dwarven-realms-steam-key-giveaway"
@@ -302,7 +266,7 @@
       "type": "Game",
       "platforms": "PC",
       "end_date": "N/A",
-      "users": 448820,
+      "users": 450150,
       "status": "Active",
       "gamerpower_url": "https://www.gamerpower.com/gigabash-pc-giveaway",
       "open_giveaway": "https://www.gamerpower.com/open/gigabash-pc-giveaway"
@@ -320,7 +284,7 @@
       "type": "Game",
       "platforms": "VR",
       "end_date": "N/A",
-      "users": 437690,
+      "users": 439150,
       "status": "Active",
       "gamerpower_url": "https://www.gamerpower.com/sharknado-vr-rift-giveaway",
       "open_giveaway": "https://www.gamerpower.com/open/sharknado-vr-rift-giveaway"
@@ -338,7 +302,7 @@
       "type": "Game",
       "platforms": "PC, Itch.io, DRM-Free",
       "end_date": "N/A",
-      "users": 654730,
+      "users": 656190,
       "status": "Active",
       "gamerpower_url": "https://www.gamerpower.com/dual-chroma-academy-carols-itch-io-giveaway",
       "open_giveaway": "https://www.gamerpower.com/open/dual-chroma-academy-carols-itch-io-giveaway"
