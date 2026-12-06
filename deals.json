@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-06T05:14:32.799Z",
+  "lastUpdated": "2026-12-06T14:59:33.678Z",
   "freeGames": [
     {
       "id": 1294,
@@ -14,7 +14,7 @@
       "type": "Game",
       "platforms": "PC, DRM-Free",
       "end_date": "N/A",
-      "users": 58280,
+      "users": 59880,
       "status": "Active",
       "gamerpower_url": "https://www.gamerpower.com/die-young",
       "open_giveaway": "https://www.gamerpower.com/open/die-young"
@@ -32,7 +32,7 @@
       "type": "Game",
       "platforms": "Android, iOS",
       "end_date": "2026-12-10 23:59:00",
-      "users": 5870,
+      "users": 6440,
       "status": "Active",
       "gamerpower_url": "https://www.gamerpower.com/hidden-around-the-world-mobile-giveaway",
       "open_giveaway": "https://www.gamerpower.com/open/hidden-around-the-world-mobile-giveaway"
@@ -50,7 +50,7 @@
       "type": "Game",
       "platforms": "PC, Epic Games Store",
       "end_date": "2026-12-10 23:59:00",
-      "users": 13450,
+      "users": 14800,
       "status": "Active",
       "gamerpower_url": "https://www.gamerpower.com/strange-antiquities-epic-games-giveaway",
       "open_giveaway": "https://www.gamerpower.com/open/strange-antiquities-epic-games-giveaway"
@@ -68,28 +68,10 @@
       "type": "Game",
       "platforms": "PC, Epic Games Store",
       "end_date": "2026-12-07 23:59:00",
-      "users": 73860,
+      "users": 75340,
       "status": "Active",
       "gamerpower_url": "https://www.gamerpower.com/mafia-hotel-epic-games-giveaway",
       "open_giveaway": "https://www.gamerpower.com/open/mafia-hotel-epic-games-giveaway"
-    },
-    {
-      "id": 3863,
-      "title": "Lonely in the Winter (itch.io) Giveaway",
-      "worth": "$2.99",
-      "thumbnail": "https://www.gamerpower.com/offers/1/6b0a113ba497d.jpg",
-      "image": "https://www.gamerpower.com/offers/1b/6b0a113ba497d.jpg",
-      "description": "Claim Lonely in the Winter for free via itch.io! Lonely in the Winter is a small 2d rpg game with casual gameplay.",
-      "instructions": "1. Click the \"Get Giveaway\" button to visit the giveaway page.\r\n2. Click the button \"Download or Claim\" before the offer expires.\r\n3. Login into your itch.io account to access the game.",
-      "open_giveaway_url": "https://www.gamerpower.com/open/lonely-in-the-winter-itch-io-giveaway",
-      "published_date": "2026-11-27 18:24:43",
-      "type": "Game",
-      "platforms": "PC, Itch.io, DRM-Free",
-      "end_date": "2026-12-06 23:59:00",
-      "users": 47980,
-      "status": "Active",
-      "gamerpower_url": "https://www.gamerpower.com/lonely-in-the-winter-itch-io-giveaway",
-      "open_giveaway": "https://www.gamerpower.com/open/lonely-in-the-winter-itch-io-giveaway"
     },
     {
       "id": 3861,
@@ -104,7 +86,7 @@
       "type": "Game",
       "platforms": "PC, Itch.io",
       "end_date": "2026-12-31 23:59:00",
-      "users": 49870,
+      "users": 51520,
       "status": "Active",
       "gamerpower_url": "https://www.gamerpower.com/rulebound-itch-io-giveaway",
       "open_giveaway": "https://www.gamerpower.com/open/rulebound-itch-io-giveaway"
@@ -122,7 +104,7 @@
       "type": "Game",
       "platforms": "PC, DRM-Free",
       "end_date": "N/A",
-      "users": 57740,
+      "users": 59200,
       "status": "Active",
       "gamerpower_url": "https://www.gamerpower.com/mysterious-house-pc-giveaway",
       "open_giveaway": "https://www.gamerpower.com/open/mysterious-house-pc-giveaway"
@@ -140,7 +122,7 @@
       "type": "Game",
       "platforms": "PC, DRM-Free",
       "end_date": "N/A",
-      "users": 201010,
+      "users": 202240,
       "status": "Active",
       "gamerpower_url": "https://www.gamerpower.com/my-darkest-witch-pc-giveaway",
       "open_giveaway": "https://www.gamerpower.com/open/my-darkest-witch-pc-giveaway"
@@ -158,7 +140,7 @@
       "type": "Game",
       "platforms": "PC, DRM-Free",
       "end_date": "N/A",
-      "users": 220860,
+      "users": 222260,
       "status": "Active",
       "gamerpower_url": "https://www.gamerpower.com/ancient-evil-pc-giveaway",
       "open_giveaway": "https://www.gamerpower.com/open/ancient-evil-pc-giveaway"
@@ -176,7 +158,7 @@
       "type": "Game",
       "platforms": "PC, DRM-Free",
       "end_date": "N/A",
-      "users": 256030,
+      "users": 257570,
       "status": "Active",
       "gamerpower_url": "https://www.gamerpower.com/last-room-pc-giveaway",
       "open_giveaway": "https://www.gamerpower.com/open/last-room-pc-giveaway"
@@ -194,7 +176,7 @@
       "type": "Game",
       "platforms": "PC, DRM-Free",
       "end_date": "N/A",
-      "users": 325630,
+      "users": 327000,
       "status": "Active",
       "gamerpower_url": "https://www.gamerpower.com/best-plumber-pc-giveaway",
       "open_giveaway": "https://www.gamerpower.com/open/best-plumber-pc-giveaway"
@@ -212,7 +194,7 @@
       "type": "Game",
       "platforms": "PC, DRM-Free",
       "end_date": "N/A",
-      "users": 383430,
+      "users": 384860,
       "status": "Active",
       "gamerpower_url": "https://www.gamerpower.com/battle-ram-pc-giveaway",
       "open_giveaway": "https://www.gamerpower.com/open/battle-ram-pc-giveaway"
@@ -230,7 +212,7 @@
       "type": "Game",
       "platforms": "PC, DRM-Free",
       "end_date": "N/A",
-      "users": 396550,
+      "users": 397640,
       "status": "Active",
       "gamerpower_url": "https://www.gamerpower.com/leaper-pc-giveaway",
       "open_giveaway": "https://www.gamerpower.com/open/leaper-pc-giveaway"
@@ -248,7 +230,7 @@
       "type": "Game",
       "platforms": "PC, Steam",
       "end_date": "N/A",
-      "users": 934010,
+      "users": 936140,
       "status": "Active",
       "gamerpower_url": "https://www.gamerpower.com/dwarven-realms-steam-key-giveaway",
       "open_giveaway": "https://www.gamerpower.com/open/dwarven-realms-steam-key-giveaway"
@@ -266,7 +248,7 @@
       "type": "Game",
       "platforms": "PC",
       "end_date": "N/A",
-      "users": 450150,
+      "users": 451490,
       "status": "Active",
       "gamerpower_url": "https://www.gamerpower.com/gigabash-pc-giveaway",
       "open_giveaway": "https://www.gamerpower.com/open/gigabash-pc-giveaway"
@@ -284,7 +266,7 @@
       "type": "Game",
       "platforms": "VR",
       "end_date": "N/A",
-      "users": 439150,
+      "users": 440360,
       "status": "Active",
       "gamerpower_url": "https://www.gamerpower.com/sharknado-vr-rift-giveaway",
       "open_giveaway": "https://www.gamerpower.com/open/sharknado-vr-rift-giveaway"
@@ -302,7 +284,7 @@
       "type": "Game",
       "platforms": "PC, Itch.io, DRM-Free",
       "end_date": "N/A",
-      "users": 656190,
+      "users": 657570,
       "status": "Active",
       "gamerpower_url": "https://www.gamerpower.com/dual-chroma-academy-carols-itch-io-giveaway",
       "open_giveaway": "https://www.gamerpower.com/open/dual-chroma-academy-carols-itch-io-giveaway"
