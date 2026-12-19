@@ -1,6 +1,24 @@
 {
-  "lastUpdated": "2026-12-19T16:22:42.605Z",
+  "lastUpdated": "2026-12-19T20:46:44.779Z",
   "freeGames": [
+    {
+      "id": 3899,
+      "title": "1000xRESIST (Epic Games) Giveaway",
+      "worth": "$19.99",
+      "thumbnail": "https://www.gamerpower.com/offers/1/6b26ab3809a03.jpg",
+      "image": "https://www.gamerpower.com/offers/1b/6b26ab3809a03.jpg",
+      "description": "1000xRESIST is today's Epic mystery game, and it's free to keep for the next 24 hours. You play Watcher, serving the immortal ALLMOTHER in an underground society built after an alien disease wiped out humanity.",
+      "instructions": "1. Open the 1000xRESIST page on the Epic Games Store\r\n2. Sign in to your Epic account.\r\n3. Then click \"Get\" and place the free order to add the game to your library.\r\n4. Make sure to claim it before December 20, 2026!",
+      "open_giveaway_url": "https://www.gamerpower.com/open/1000xresist-epic-games-giveaway",
+      "published_date": "2026-12-19 11:06:03",
+      "type": "Game",
+      "platforms": "PC, Epic Games Store",
+      "end_date": "2026-12-20 23:59:00",
+      "users": 4260,
+      "status": "Active",
+      "gamerpower_url": "https://www.gamerpower.com/1000xresist-epic-games-giveaway",
+      "open_giveaway": "https://www.gamerpower.com/open/1000xresist-epic-games-giveaway"
+    },
     {
       "id": 3898,
       "title": "Town of illustive (STOVE) Giveaway",
@@ -14,7 +32,7 @@
       "type": "Game",
       "platforms": "PC",
       "end_date": "2026-12-20 23:59:00",
-      "users": 10,
+      "users": 3480,
       "status": "Active",
       "gamerpower_url": "https://www.gamerpower.com/town-of-illustive-stove-giveaway",
       "open_giveaway": "https://www.gamerpower.com/open/town-of-illustive-stove-giveaway"
@@ -32,28 +50,10 @@
       "type": "Game",
       "platforms": "PC, Steam",
       "end_date": "2026-12-20 23:59:00",
-      "users": 17070,
+      "users": 19970,
       "status": "Active",
       "gamerpower_url": "https://www.gamerpower.com/vampire-party-steam-giveaway",
       "open_giveaway": "https://www.gamerpower.com/open/vampire-party-steam-giveaway"
-    },
-    {
-      "id": 3895,
-      "title": "PlateUp! (Epic Games) Giveaway",
-      "worth": "$19.99",
-      "thumbnail": "https://www.gamerpower.com/offers/1/6b255922cf6b2.jpg",
-      "image": "https://www.gamerpower.com/offers/1b/6b255922cf6b2.jpg",
-      "description": "PlateUp! is today's Epic holiday mystery game, and it's free to keep on the Epic Games Store for the next 24 hours. Run a restaurant solo or with up to three friends..",
-      "instructions": "1. Open the PlateUp! page on the Epic Games Store.\r\n2. Sign in to your Epic account.\r\n3. Then click \"Get\" and place the free order to add the game to your library.\r\n4. Make sure to claim it before December 19, 2026 at 16:00 (Lisbon time)!",
-      "open_giveaway_url": "https://www.gamerpower.com/open/plateup-epic-games-giveaway",
-      "published_date": "2026-12-18 11:04:07",
-      "type": "Game",
-      "platforms": "PC, Epic Games Store",
-      "end_date": "2026-12-19 23:59:00",
-      "users": 11270,
-      "status": "Active",
-      "gamerpower_url": "https://www.gamerpower.com/plateup-epic-games-giveaway",
-      "open_giveaway": "https://www.gamerpower.com/open/plateup-epic-games-giveaway"
     },
     {
       "id": 3894,
@@ -68,28 +68,10 @@
       "type": "Game",
       "platforms": "PC, GOG",
       "end_date": "2026-12-21 23:59:00",
-      "users": 15510,
+      "users": 17820,
       "status": "Active",
       "gamerpower_url": "https://www.gamerpower.com/circle-empires-gog-giveaway",
       "open_giveaway": "https://www.gamerpower.com/open/circle-empires-gog-giveaway"
-    },
-    {
-      "id": 2994,
-      "title": "Breathedge (Steam) Key Giveaway",
-      "worth": "$24.99",
-      "thumbnail": "https://www.gamerpower.com/offers/1/6747512096284.jpg",
-      "image": "https://www.gamerpower.com/offers/1b/6747512096284.jpg",
-      "description": "Let’s explore space! Fanatical is back with another cool Steam giveaway! Claim free Steam keys for Breathedge! Breathedge is an engaging space survival adventure game that lets you craft tools, pilot vehicles, and even take control of space stations. Check it out!",
-      "instructions": "1. Login into your Fanatical account and subscribe to their newsletter\r\n2. Link a valid Steam account and unlock your Steam key!\r\n3. Launch the Steam client and click the Games menu option.\r\n4. Choose \"Activate a Product on Steam\" to redeem your Steam key.",
-      "open_giveaway_url": "https://www.gamerpower.com/open/breathedge-steam-key-giveaway",
-      "published_date": "2026-12-18 09:00:56",
-      "type": "Game",
-      "platforms": "PC, Steam",
-      "end_date": "2026-12-19 23:59:00",
-      "users": 37450,
-      "status": "Active",
-      "gamerpower_url": "https://www.gamerpower.com/breathedge-steam-key-giveaway",
-      "open_giveaway": "https://www.gamerpower.com/open/breathedge-steam-key-giveaway"
     },
     {
       "id": 3889,
@@ -104,7 +86,7 @@
       "type": "Game",
       "platforms": "Epic Games Store, Android, iOS",
       "end_date": "2026-12-24 23:59:00",
-      "users": 10810,
+      "users": 11780,
       "status": "Active",
       "gamerpower_url": "https://www.gamerpower.com/the-dark-meadow-mobile-giveaway",
       "open_giveaway": "https://www.gamerpower.com/open/the-dark-meadow-mobile-giveaway"
@@ -122,7 +104,7 @@
       "type": "Game",
       "platforms": "PC, Epic Games Store",
       "end_date": "2027-01-03 23:59:00",
-      "users": 25460,
+      "users": 26520,
       "status": "Active",
       "gamerpower_url": "https://www.gamerpower.com/courier-of-the-dead-epic-games-giveaway",
       "open_giveaway": "https://www.gamerpower.com/open/courier-of-the-dead-epic-games-giveaway"
@@ -140,7 +122,7 @@
       "type": "Game",
       "platforms": "PC, Epic Games Store",
       "end_date": "2026-12-31 23:59:00",
-      "users": 26900,
+      "users": 27750,
       "status": "Active",
       "gamerpower_url": "https://www.gamerpower.com/bunnyhop-epic-games-giveaway",
       "open_giveaway": "https://www.gamerpower.com/open/bunnyhop-epic-games-giveaway"
@@ -158,7 +140,7 @@
       "type": "Game",
       "platforms": "PC, Itch.io, DRM-Free",
       "end_date": "2027-01-05 23:59:59",
-      "users": 73880,
+      "users": 75910,
       "status": "Active",
       "gamerpower_url": "https://www.gamerpower.com/will-glow-the-wisp-itchio",
       "open_giveaway": "https://www.gamerpower.com/open/will-glow-the-wisp-itchio"
@@ -176,7 +158,7 @@
       "type": "Game",
       "platforms": "PC",
       "end_date": "2026-12-22 23:59:00",
-      "users": 65440,
+      "users": 67060,
       "status": "Active",
       "gamerpower_url": "https://www.gamerpower.com/ttpk-stove-giveaway",
       "open_giveaway": "https://www.gamerpower.com/open/ttpk-stove-giveaway"
@@ -194,7 +176,7 @@
       "type": "Game",
       "platforms": "PC, Epic Games Store",
       "end_date": "2027-01-09 23:59:00",
-      "users": 46950,
+      "users": 47810,
       "status": "Active",
       "gamerpower_url": "https://www.gamerpower.com/pinlody-midnight-gold-epic-games-giveaway",
       "open_giveaway": "https://www.gamerpower.com/open/pinlody-midnight-gold-epic-games-giveaway"
@@ -212,7 +194,7 @@
       "type": "Game",
       "platforms": "PC, Epic Games Store",
       "end_date": "2027-01-09 23:59:00",
-      "users": 45340,
+      "users": 46200,
       "status": "Active",
       "gamerpower_url": "https://www.gamerpower.com/wondering-heart-epic-games-giveaway",
       "open_giveaway": "https://www.gamerpower.com/open/wondering-heart-epic-games-giveaway"
@@ -230,7 +212,7 @@
       "type": "Game",
       "platforms": "PC, Itch.io",
       "end_date": "2026-12-31 23:59:00",
-      "users": 144830,
+      "users": 147000,
       "status": "Active",
       "gamerpower_url": "https://www.gamerpower.com/rulebound-itch-io-giveaway",
       "open_giveaway": "https://www.gamerpower.com/open/rulebound-itch-io-giveaway"
@@ -248,7 +230,7 @@
       "type": "Game",
       "platforms": "PC, DRM-Free",
       "end_date": "N/A",
-      "users": 139140,
+      "users": 141010,
       "status": "Active",
       "gamerpower_url": "https://www.gamerpower.com/mysterious-house-pc-giveaway",
       "open_giveaway": "https://www.gamerpower.com/open/mysterious-house-pc-giveaway"
@@ -266,7 +248,7 @@
       "type": "Game",
       "platforms": "PC, DRM-Free",
       "end_date": "N/A",
-      "users": 283600,
+      "users": 285400,
       "status": "Active",
       "gamerpower_url": "https://www.gamerpower.com/my-darkest-witch-pc-giveaway",
       "open_giveaway": "https://www.gamerpower.com/open/my-darkest-witch-pc-giveaway"
@@ -284,7 +266,7 @@
       "type": "Game",
       "platforms": "PC, Itch.io, DRM-Free",
       "end_date": "2026-12-20 23:59:00",
-      "users": 66970,
+      "users": 68880,
       "status": "Active",
       "gamerpower_url": "https://www.gamerpower.com/molokaust-itch-io-giveaway",
       "open_giveaway": "https://www.gamerpower.com/open/molokaust-itch-io-giveaway"
@@ -302,7 +284,7 @@
       "type": "Game",
       "platforms": "PC, DRM-Free",
       "end_date": "N/A",
-      "users": 305710,
+      "users": 307480,
       "status": "Active",
       "gamerpower_url": "https://www.gamerpower.com/ancient-evil-pc-giveaway",
       "open_giveaway": "https://www.gamerpower.com/open/ancient-evil-pc-giveaway"
@@ -320,7 +302,7 @@
       "type": "Game",
       "platforms": "PC, DRM-Free",
       "end_date": "N/A",
-      "users": 339710,
+      "users": 341420,
       "status": "Active",
       "gamerpower_url": "https://www.gamerpower.com/last-room-pc-giveaway",
       "open_giveaway": "https://www.gamerpower.com/open/last-room-pc-giveaway"
@@ -338,7 +320,7 @@
       "type": "Game",
       "platforms": "PC, DRM-Free",
       "end_date": "N/A",
-      "users": 410840,
+      "users": 412560,
       "status": "Active",
       "gamerpower_url": "https://www.gamerpower.com/best-plumber-pc-giveaway",
       "open_giveaway": "https://www.gamerpower.com/open/best-plumber-pc-giveaway"
@@ -356,7 +338,7 @@
       "type": "Game",
       "platforms": "PC, DRM-Free",
       "end_date": "N/A",
-      "users": 467910,
+      "users": 469690,
       "status": "Active",
       "gamerpower_url": "https://www.gamerpower.com/battle-ram-pc-giveaway",
       "open_giveaway": "https://www.gamerpower.com/open/battle-ram-pc-giveaway"
@@ -374,7 +356,7 @@
       "type": "Game",
       "platforms": "PC, DRM-Free",
       "end_date": "N/A",
-      "users": 479430,
+      "users": 481060,
       "status": "Active",
       "gamerpower_url": "https://www.gamerpower.com/leaper-pc-giveaway",
       "open_giveaway": "https://www.gamerpower.com/open/leaper-pc-giveaway"
@@ -392,7 +374,7 @@
       "type": "Game",
       "platforms": "PC, Steam",
       "end_date": "N/A",
-      "users": 1052290,
+      "users": 1054190,
       "status": "Active",
       "gamerpower_url": "https://www.gamerpower.com/dwarven-realms-steam-key-giveaway",
       "open_giveaway": "https://www.gamerpower.com/open/dwarven-realms-steam-key-giveaway"
@@ -410,7 +392,7 @@
       "type": "Game",
       "platforms": "PC",
       "end_date": "N/A",
-      "users": 535950,
+      "users": 537660,
       "status": "Active",
       "gamerpower_url": "https://www.gamerpower.com/gigabash-pc-giveaway",
       "open_giveaway": "https://www.gamerpower.com/open/gigabash-pc-giveaway"
@@ -428,7 +410,7 @@
       "type": "Game",
       "platforms": "VR",
       "end_date": "N/A",
-      "users": 517950,
+      "users": 519670,
       "status": "Active",
       "gamerpower_url": "https://www.gamerpower.com/sharknado-vr-rift-giveaway",
       "open_giveaway": "https://www.gamerpower.com/open/sharknado-vr-rift-giveaway"
@@ -446,7 +428,7 @@
       "type": "Game",
       "platforms": "PC, Itch.io, DRM-Free",
       "end_date": "N/A",
-      "users": 733840,
+      "users": 735460,
       "status": "Active",
       "gamerpower_url": "https://www.gamerpower.com/dual-chroma-academy-carols-itch-io-giveaway",
       "open_giveaway": "https://www.gamerpower.com/open/dual-chroma-academy-carols-itch-io-giveaway"
