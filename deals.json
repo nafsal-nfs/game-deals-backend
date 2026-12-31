@@ -1,23 +1,41 @@
 {
-  "lastUpdated": "2026-12-31T13:45:18.515Z",
+  "lastUpdated": "2026-12-31T23:01:05.861Z",
   "freeGames": [
     {
-      "id": 3922,
-      "title": "Another Crab's Treasure (Epic Games) Giveaway",
+      "id": 3924,
+      "title": "Mark of the Deep (Mobile) Giveaway",
+      "worth": "$19.99",
+      "thumbnail": "https://www.gamerpower.com/offers/1/6b3683c6f3c55.jpg",
+      "image": "https://www.gamerpower.com/offers/1b/6b3683c6f3c55.jpg",
+      "description": "Mark of the Deep is a hand-drawn isometric soulslike metroidvania, and the Mobile version is free on the Epic Games Store App right now. Claim it before January 7 and it's yours to keep on mobile.",
+      "instructions": "1. Open the Mark of the Deep page on the Epic Games Store.\r\n2. Sign in to your Epic account.\r\n3. Then click \"Get\" and place the free order to add the game to your library.\r\n4. Make sure to claim it before January 7!",
+      "open_giveaway_url": "https://www.gamerpower.com/open/mark-of-the-deep-mobile-epic-games-giveaway",
+      "published_date": "2026-12-31 11:35:48",
+      "type": "Game",
+      "platforms": "Epic Games Store, iOS, Android",
+      "end_date": "2027-01-07 23:59:00",
+      "users": 4310,
+      "status": "Active",
+      "gamerpower_url": "https://www.gamerpower.com/mark-of-the-deep-mobile-epic-games-giveaway",
+      "open_giveaway": "https://www.gamerpower.com/open/mark-of-the-deep-mobile-epic-games-giveaway"
+    },
+    {
+      "id": 3923,
+      "title": "PAYDAY 3 (Epic Games) Giveaway",
       "worth": "$29.99",
-      "thumbnail": "https://www.gamerpower.com/offers/1/6b352b122c532.jpg",
-      "image": "https://www.gamerpower.com/offers/1b/6b352b122c532.jpg",
-      "description": "Another Crab's Treasure turns a hermit crab's money trouble into a colourful soulslike adventure under the sea. It's free on the Epic Games Store for 24 hours, so grab it before December 31! As Kril, you'll dodge, parry and whack through a polluted ocean to buy back your home.",
-      "instructions": "1. Open the Another Crab's Treasure page on the Epic Games Store. \r\n2. Sign in to your Epic account. \r\n3. Then click \"Get\" and place the free order to add the game to your library. \r\n4. Make sure to claim it before December 31!",
-      "open_giveaway_url": "https://www.gamerpower.com/open/another-crabs-treasure-epic-games-giveaway",
-      "published_date": "2026-12-30 11:04:30",
+      "thumbnail": "https://www.gamerpower.com/offers/1/6b367c9252a53.jpg",
+      "image": "https://www.gamerpower.com/offers/1b/6b367c9252a53.jpg",
+      "description": "The heist is back on. PAYDAY 3 is free to keep on the Epic Games Store for a week, so grab your crew and claim it before January 7. Plan the job and pull off co-op robberies with up to three friends, just try not to trip the alarm on your way out.",
+      "instructions": "1. Open the PAYDAY 3 page on the Epic Games Store.\r\n2. Sign in to your Epic account.\r\n3. Then click \"Get\" and place the free order to add the game to your library.\r\n4. Make sure to claim it before January 7!",
+      "open_giveaway_url": "https://www.gamerpower.com/open/payday-3-epic-games-giveaway",
+      "published_date": "2026-12-31 11:06:14",
       "type": "Game",
       "platforms": "PC, Epic Games Store",
-      "end_date": "2026-12-31 23:59:00",
-      "users": 14000,
+      "end_date": "2027-01-07 23:59:00",
+      "users": 8510,
       "status": "Active",
-      "gamerpower_url": "https://www.gamerpower.com/another-crabs-treasure-epic-games-giveaway",
-      "open_giveaway": "https://www.gamerpower.com/open/another-crabs-treasure-epic-games-giveaway"
+      "gamerpower_url": "https://www.gamerpower.com/payday-3-epic-games-giveaway",
+      "open_giveaway": "https://www.gamerpower.com/open/payday-3-epic-games-giveaway"
     },
     {
       "id": 3921,
@@ -32,7 +50,7 @@
       "type": "Game",
       "platforms": "PC, GOG",
       "end_date": "2027-01-02 23:59:00",
-      "users": 15320,
+      "users": 19450,
       "status": "Active",
       "gamerpower_url": "https://www.gamerpower.com/annas-quest-gog-giveaway",
       "open_giveaway": "https://www.gamerpower.com/open/annas-quest-gog-giveaway"
@@ -50,7 +68,7 @@
       "type": "Game",
       "platforms": "PC, Epic Games Store",
       "end_date": "2027-01-10 23:59:00",
-      "users": 31940,
+      "users": 34620,
       "status": "Active",
       "gamerpower_url": "https://www.gamerpower.com/two-skateboards-driving-simulator-epic-games-giveaway",
       "open_giveaway": "https://www.gamerpower.com/open/two-skateboards-driving-simulator-epic-games-giveaway"
@@ -68,7 +86,7 @@
       "type": "Game",
       "platforms": "PC, Epic Games Store",
       "end_date": "2027-01-02 23:59:00",
-      "users": 198680,
+      "users": 201080,
       "status": "Active",
       "gamerpower_url": "https://www.gamerpower.com/together-after-dark-epic-games-giveaway",
       "open_giveaway": "https://www.gamerpower.com/open/together-after-dark-epic-games-giveaway"
@@ -86,7 +104,7 @@
       "type": "Game",
       "platforms": "PC, Itch.io",
       "end_date": "2027-01-01 23:59:00",
-      "users": 47620,
+      "users": 50380,
       "status": "Active",
       "gamerpower_url": "https://www.gamerpower.com/hotdog-killer-itch-io-giveaway",
       "open_giveaway": "https://www.gamerpower.com/open/hotdog-killer-itch-io-giveaway"
@@ -104,7 +122,7 @@
       "type": "Game",
       "platforms": "PC, Itch.io",
       "end_date": "2027-01-05 23:59:00",
-      "users": 51320,
+      "users": 54250,
       "status": "Active",
       "gamerpower_url": "https://www.gamerpower.com/labyrinthine-dreams-itch-io-giveaway",
       "open_giveaway": "https://www.gamerpower.com/open/labyrinthine-dreams-itch-io-giveaway"
@@ -122,7 +140,7 @@
       "type": "Game",
       "platforms": "PC, Itch.io",
       "end_date": "2027-01-05 23:59:00",
-      "users": 47440,
+      "users": 50140,
       "status": "Active",
       "gamerpower_url": "https://www.gamerpower.com/what-happened-to-squad-7-itch-io-giveaway",
       "open_giveaway": "https://www.gamerpower.com/open/what-happened-to-squad-7-itch-io-giveaway"
@@ -140,28 +158,10 @@
       "type": "Game",
       "platforms": "PC, DRM-Free",
       "end_date": "N/A",
-      "users": 69210,
+      "users": 71850,
       "status": "Active",
       "gamerpower_url": "https://www.gamerpower.com/exit-limbo-opening-pc",
       "open_giveaway": "https://www.gamerpower.com/open/exit-limbo-opening-pc"
-    },
-    {
-      "id": 3909,
-      "title": "Calico (Mobile) Giveaway",
-      "worth": "$11.99",
-      "thumbnail": "https://www.gamerpower.com/offers/1/6b2d4400c38b7.jpg",
-      "image": "https://www.gamerpower.com/offers/1b/6b2d4400c38b7.jpg",
-      "description": "Calico is a cozy day-in-the-life sim about rebuilding a cat café. It's free on the Epic Games Store mobile app this week, so claim it before the offer ends. Decorate the café, fill it with cute animals and help the townsfolk with their requests.",
-      "instructions": "1. Open the Epic Games Store app on Android or iOS, or the Epic mobile page.\n2. Sign in to your Epic account.\n3. Find Calico in the free games section and tap Get to add it to your library.\n4. Make sure to claim it before December 31, 2026!",
-      "open_giveaway_url": "https://www.gamerpower.com/open/calico-mobile-giveaway",
-      "published_date": "2026-12-24 11:13:22",
-      "type": "Game",
-      "platforms": "Epic Games Store, Android, iOS",
-      "end_date": "2026-12-31 23:59:00",
-      "users": 39910,
-      "status": "Active",
-      "gamerpower_url": "https://www.gamerpower.com/calico-mobile-giveaway",
-      "open_giveaway": "https://www.gamerpower.com/open/calico-mobile-giveaway"
     },
     {
       "id": 3697,
@@ -176,7 +176,7 @@
       "type": "Game",
       "platforms": "PC, Itch.io, DRM-Free",
       "end_date": "2026-12-31 23:59:00",
-      "users": 269620,
+      "users": 272570,
       "status": "Active",
       "gamerpower_url": "https://www.gamerpower.com/nightbell-itch-io-giveaway",
       "open_giveaway": "https://www.gamerpower.com/open/nightbell-itch-io-giveaway"
@@ -194,7 +194,7 @@
       "type": "Game",
       "platforms": "PC, Itch.io, DRM-Free",
       "end_date": "2026-12-31 23:59:00",
-      "users": 282350,
+      "users": 285280,
       "status": "Active",
       "gamerpower_url": "https://www.gamerpower.com/dire-echo-itchio-giveaway",
       "open_giveaway": "https://www.gamerpower.com/open/dire-echo-itchio-giveaway"
@@ -212,7 +212,7 @@
       "type": "Game",
       "platforms": "PC, Itch.io, DRM-Free",
       "end_date": "2027-01-01 23:59:00",
-      "users": 95040,
+      "users": 97850,
       "status": "Active",
       "gamerpower_url": "https://www.gamerpower.com/liminal-lane-itch-io-giveaway",
       "open_giveaway": "https://www.gamerpower.com/open/liminal-lane-itch-io-giveaway"
@@ -230,7 +230,7 @@
       "type": "Game",
       "platforms": "PC, Itch.io",
       "end_date": "2027-01-05 23:59:00",
-      "users": 45510,
+      "users": 48130,
       "status": "Active",
       "gamerpower_url": "https://www.gamerpower.com/easy-as-pi-itch-io-giveaway",
       "open_giveaway": "https://www.gamerpower.com/open/easy-as-pi-itch-io-giveaway"
@@ -248,7 +248,7 @@
       "type": "Game",
       "platforms": "PC, Itch.io, DRM-Free",
       "end_date": "2027-01-05 23:59:59",
-      "users": 104800,
+      "users": 107550,
       "status": "Active",
       "gamerpower_url": "https://www.gamerpower.com/assassin-at-crimson-keep",
       "open_giveaway": "https://www.gamerpower.com/open/assassin-at-crimson-keep"
@@ -266,7 +266,7 @@
       "type": "Game",
       "platforms": "PC, Itch.io, DRM-Free",
       "end_date": "2027-01-01 23:59:00",
-      "users": 90680,
+      "users": 93340,
       "status": "Active",
       "gamerpower_url": "https://www.gamerpower.com/liminal-space-holiday-itch-io-giveaway",
       "open_giveaway": "https://www.gamerpower.com/open/liminal-space-holiday-itch-io-giveaway"
@@ -284,7 +284,7 @@
       "type": "Game",
       "platforms": "PC, Itch.io, DRM-Free",
       "end_date": "2026-12-31 23:59:59",
-      "users": 212550,
+      "users": 215680,
       "status": "Active",
       "gamerpower_url": "https://www.gamerpower.com/madness-inside-itch-io-giveaway",
       "open_giveaway": "https://www.gamerpower.com/open/madness-inside-itch-io-giveaway"
@@ -302,7 +302,7 @@
       "type": "Game",
       "platforms": "PC, Itch.io, DRM-Free",
       "end_date": "2027-01-01 23:59:00",
-      "users": 77010,
+      "users": 79680,
       "status": "Active",
       "gamerpower_url": "https://www.gamerpower.com/the-lost-painter-itchio-giveaway",
       "open_giveaway": "https://www.gamerpower.com/open/the-lost-painter-itchio-giveaway"
@@ -320,7 +320,7 @@
       "type": "Game",
       "platforms": "PC, Itch.io, DRM-Free",
       "end_date": "2027-01-05 23:59:00",
-      "users": 64270,
+      "users": 66990,
       "status": "Active",
       "gamerpower_url": "https://www.gamerpower.com/maze-burrow-itch-io-giveaway",
       "open_giveaway": "https://www.gamerpower.com/open/maze-burrow-itch-io-giveaway"
@@ -338,7 +338,7 @@
       "type": "Game",
       "platforms": "PC, Epic Games Store",
       "end_date": "2027-01-03 23:59:00",
-      "users": 91790,
+      "users": 93990,
       "status": "Active",
       "gamerpower_url": "https://www.gamerpower.com/courier-of-the-dead-epic-games-giveaway",
       "open_giveaway": "https://www.gamerpower.com/open/courier-of-the-dead-epic-games-giveaway"
@@ -356,7 +356,7 @@
       "type": "Game",
       "platforms": "PC, Epic Games Store",
       "end_date": "2026-12-31 23:59:00",
-      "users": 91850,
+      "users": 94170,
       "status": "Active",
       "gamerpower_url": "https://www.gamerpower.com/bunnyhop-epic-games-giveaway",
       "open_giveaway": "https://www.gamerpower.com/open/bunnyhop-epic-games-giveaway"
@@ -374,7 +374,7 @@
       "type": "Game",
       "platforms": "PC, Itch.io, DRM-Free",
       "end_date": "2027-01-05 23:59:59",
-      "users": 170570,
+      "users": 173030,
       "status": "Active",
       "gamerpower_url": "https://www.gamerpower.com/will-glow-the-wisp-itchio",
       "open_giveaway": "https://www.gamerpower.com/open/will-glow-the-wisp-itchio"
@@ -392,7 +392,7 @@
       "type": "Game",
       "platforms": "PC, Epic Games Store",
       "end_date": "2027-01-09 23:59:00",
-      "users": 109830,
+      "users": 111960,
       "status": "Active",
       "gamerpower_url": "https://www.gamerpower.com/pinlody-midnight-gold-epic-games-giveaway",
       "open_giveaway": "https://www.gamerpower.com/open/pinlody-midnight-gold-epic-games-giveaway"
@@ -410,7 +410,7 @@
       "type": "Game",
       "platforms": "PC, Epic Games Store",
       "end_date": "2027-01-09 23:59:00",
-      "users": 104420,
+      "users": 106550,
       "status": "Active",
       "gamerpower_url": "https://www.gamerpower.com/wondering-heart-epic-games-giveaway",
       "open_giveaway": "https://www.gamerpower.com/open/wondering-heart-epic-games-giveaway"
@@ -428,7 +428,7 @@
       "type": "Game",
       "platforms": "PC, Itch.io",
       "end_date": "2026-12-31 23:59:00",
-      "users": 250460,
+      "users": 253640,
       "status": "Active",
       "gamerpower_url": "https://www.gamerpower.com/rulebound-itch-io-giveaway",
       "open_giveaway": "https://www.gamerpower.com/open/rulebound-itch-io-giveaway"
@@ -446,7 +446,7 @@
       "type": "Game",
       "platforms": "PC, DRM-Free",
       "end_date": "N/A",
-      "users": 222720,
+      "users": 224940,
       "status": "Active",
       "gamerpower_url": "https://www.gamerpower.com/mysterious-house-pc-giveaway",
       "open_giveaway": "https://www.gamerpower.com/open/mysterious-house-pc-giveaway"
@@ -464,7 +464,7 @@
       "type": "Game",
       "platforms": "PC, DRM-Free",
       "end_date": "N/A",
-      "users": 369960,
+      "users": 372340,
       "status": "Active",
       "gamerpower_url": "https://www.gamerpower.com/my-darkest-witch-pc-giveaway",
       "open_giveaway": "https://www.gamerpower.com/open/my-darkest-witch-pc-giveaway"
@@ -482,7 +482,7 @@
       "type": "Game",
       "platforms": "PC, DRM-Free",
       "end_date": "N/A",
-      "users": 394500,
+      "users": 396830,
       "status": "Active",
       "gamerpower_url": "https://www.gamerpower.com/ancient-evil-pc-giveaway",
       "open_giveaway": "https://www.gamerpower.com/open/ancient-evil-pc-giveaway"
@@ -500,7 +500,7 @@
       "type": "Game",
       "platforms": "PC, DRM-Free",
       "end_date": "N/A",
-      "users": 428150,
+      "users": 430740,
       "status": "Active",
       "gamerpower_url": "https://www.gamerpower.com/last-room-pc-giveaway",
       "open_giveaway": "https://www.gamerpower.com/open/last-room-pc-giveaway"
@@ -518,7 +518,7 @@
       "type": "Game",
       "platforms": "PC, DRM-Free",
       "end_date": "N/A",
-      "users": 500260,
+      "users": 502840,
       "status": "Active",
       "gamerpower_url": "https://www.gamerpower.com/best-plumber-pc-giveaway",
       "open_giveaway": "https://www.gamerpower.com/open/best-plumber-pc-giveaway"
@@ -536,7 +536,7 @@
       "type": "Game",
       "platforms": "PC, DRM-Free",
       "end_date": "N/A",
-      "users": 554780,
+      "users": 556790,
       "status": "Active",
       "gamerpower_url": "https://www.gamerpower.com/battle-ram-pc-giveaway",
       "open_giveaway": "https://www.gamerpower.com/open/battle-ram-pc-giveaway"
@@ -554,7 +554,7 @@
       "type": "Game",
       "platforms": "PC, Itch.io, DRM-Free",
       "end_date": "2027-01-01 23:59:00",
-      "users": 113150,
+      "users": 116020,
       "status": "Active",
       "gamerpower_url": "https://www.gamerpower.com/sleep-demon-itchio-giveaway",
       "open_giveaway": "https://www.gamerpower.com/open/sleep-demon-itchio-giveaway"
@@ -572,7 +572,7 @@
       "type": "Game",
       "platforms": "PC",
       "end_date": "N/A",
-      "users": 620360,
+      "users": 622790,
       "status": "Active",
       "gamerpower_url": "https://www.gamerpower.com/gigabash-pc-giveaway",
       "open_giveaway": "https://www.gamerpower.com/open/gigabash-pc-giveaway"
@@ -590,7 +590,7 @@
       "type": "Game",
       "platforms": "VR",
       "end_date": "N/A",
-      "users": 593210,
+      "users": 595180,
       "status": "Active",
       "gamerpower_url": "https://www.gamerpower.com/sharknado-vr-rift-giveaway",
       "open_giveaway": "https://www.gamerpower.com/open/sharknado-vr-rift-giveaway"
@@ -608,7 +608,7 @@
       "type": "Game",
       "platforms": "PC, Itch.io, DRM-Free",
       "end_date": "N/A",
-      "users": 816460,
+      "users": 818590,
       "status": "Active",
       "gamerpower_url": "https://www.gamerpower.com/dual-chroma-academy-carols-itch-io-giveaway",
       "open_giveaway": "https://www.gamerpower.com/open/dual-chroma-academy-carols-itch-io-giveaway"
